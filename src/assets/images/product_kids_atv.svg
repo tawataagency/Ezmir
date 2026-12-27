@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" rx="28" fill="#F5F6F8"/>
+  <ellipse cx="300" cy="368" rx="190" ry="22" fill="#E3DFEE"/>
+  <!-- Chassis & Frame -->
+  <path d="M168 258L212 204H342L394 252L430 278H160L168 258Z" fill="#5E3FA2"/>
+  <path d="M212 204L240 182H318L342 204H212Z" fill="#2F3A8F"/>
+  <path d="M178 250L228 214H336L382 248" stroke="#C4489B" stroke-width="5" stroke-linecap="round"/>
+  <!-- Seat -->
+  <path d="M236 184C236 172 248 164 268 164H324C342 164 352 174 352 188V200H236V184Z" fill="#1D1831"/>
+  <!-- Handlebar -->
+  <path d="M366 196L384 148M364 148H406" stroke="#1D1831" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="362" cy="148" r="8" fill="#C4489B"/>
+  <circle cx="408" cy="148" r="8" fill="#C4489B"/>
+  <!-- Front Bumper & LED -->
+  <rect x="404" y="232" width="28" height="14" rx="7" fill="#38BDF8"/>
+  <rect x="418" y="246" width="18" height="36" rx="6" fill="#292146"/>
+  <!-- Rear Rack -->
+  <rect x="148" y="196" width="60" height="10" rx="5" fill="#292146"/>
+  <!-- Rear Wheel -->
+  <circle cx="204" cy="306" r="56" fill="#1D1831"/>
+  <circle cx="204" cy="306" r="36" fill="#2D2645"/>
+  <circle cx="204" cy="306" r="22" fill="#5E3FA2"/>
+  <circle cx="204" cy="306" r="9" fill="#E3DFEE"/>
+  <!-- Front Wheel -->
+  <circle cx="394" cy="306" r="56" fill="#1D1831"/>
+  <circle cx="394" cy="306" r="36" fill="#2D2645"/>
+  <circle cx="394" cy="306" r="22" fill="#5E3FA2"/>
+  <circle cx="394" cy="306" r="9" fill="#E3DFEE"/>
+  <!-- Label Badge -->
+  <rect x="262" y="230" width="84" height="22" rx="11" fill="#1D1831"/>
+  <text x="304" y="245" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="11" font-weight="700">ATV 4×4</text>
+</svg>

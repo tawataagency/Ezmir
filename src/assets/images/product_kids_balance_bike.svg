@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" rx="28" fill="#F5F6F8"/>
+  <ellipse cx="300" cy="368" rx="185" ry="20" fill="#E3DFEE"/>
+  <!-- Rear Wheel -->
+  <circle cx="178" cy="296" r="64" fill="#1D1831"/>
+  <circle cx="178" cy="296" r="46" fill="#F5F6F8"/>
+  <circle cx="178" cy="296" r="38" stroke="#5E3FA2" stroke-width="6"/>
+  <circle cx="178" cy="296" r="12" fill="#5E3FA2"/>
+  <!-- Front Wheel -->
+  <circle cx="422" cy="296" r="64" fill="#1D1831"/>
+  <circle cx="422" cy="296" r="46" fill="#F5F6F8"/>
+  <circle cx="422" cy="296" r="38" stroke="#5E3FA2" stroke-width="6"/>
+  <circle cx="422" cy="296" r="12" fill="#5E3FA2"/>
+  <!-- Balance Frame -->
+  <path d="M178 296L242 204L374 188L422 296" stroke="#2F3A8F" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M236 218L298 258L374 188" stroke="#C4489B" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Seatpost & Saddle -->
+  <path d="M242 204L228 164" stroke="#1D1831" stroke-width="10" stroke-linecap="round"/>
+  <path d="M196 164C196 154 206 148 226 148C248 148 264 154 264 166C264 174 252 178 232 176C210 174 196 172 196 164Z" fill="#B4764B"/>
+  <!-- Handlebar -->
+  <path d="M374 188L356 122H396" stroke="#1D1831" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="382" y="114" width="28" height="16" rx="8" fill="#B4764B"/>
+</svg>

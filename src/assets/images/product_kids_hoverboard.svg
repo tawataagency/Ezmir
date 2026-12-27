@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" rx="28" fill="#F5F6F8"/>
+  <ellipse cx="300" cy="340" rx="195" ry="26" fill="#E3DFEE"/>
+  <!-- Hoverboard Left Wheel -->
+  <ellipse cx="144" cy="244" rx="44" ry="76" fill="#1D1831"/>
+  <ellipse cx="144" cy="244" rx="28" ry="50" fill="#292146"/>
+  <ellipse cx="144" cy="244" rx="16" ry="30" fill="#C4489B"/>
+  <!-- Hoverboard Right Wheel -->
+  <ellipse cx="456" cy="244" rx="44" ry="76" fill="#1D1831"/>
+  <ellipse cx="456" cy="244" rx="28" ry="50" fill="#292146"/>
+  <ellipse cx="456" cy="244" rx="16" ry="30" fill="#C4489B"/>
+  <!-- Main Deck Body -->
+  <path d="M162 204C198 182 252 182 300 202C348 182 402 182 438 204C450 226 450 264 438 282C400 296 350 296 300 278C250 296 200 296 162 282C150 264 150 226 162 204Z" fill="#5E3FA2"/>
+  <path d="M180 218C208 202 246 202 276 218V260C244 274 206 274 180 260V218Z" fill="#1D1831"/>
+  <path d="M324 218C354 202 392 202 420 218V260C394 274 356 274 324 260V218Z" fill="#1D1831"/>
+  <!-- Front LED Strips -->
+  <rect x="200" y="274" width="46" height="8" rx="4" fill="#38BDF8"/>
+  <rect x="354" y="274" width="46" height="8" rx="4" fill="#38BDF8"/>
+  <!-- Center Battery Indicator -->
+  <circle cx="300" cy="240" r="10" fill="#38BDF8"/>
+</svg>

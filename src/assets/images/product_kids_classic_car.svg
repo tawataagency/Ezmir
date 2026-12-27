@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" rx="28" fill="#F5F6F8"/>
+  <ellipse cx="300" cy="356" rx="215" ry="22" fill="#E3DFEE"/>
+  <!-- Windshield -->
+  <path d="M294 212L318 164H372L356 212H294Z" fill="#DCE9F7" stroke="#2F3A8F" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Seat -->
+  <rect x="196" y="178" width="54" height="58" rx="14" fill="#8B5A3C"/>
+  <!-- Classic Body -->
+  <path d="M112 246C112 224 132 212 162 212H422C458 212 490 228 494 256L498 292H106L112 246Z" fill="#2F3A8F"/>
+  <path d="M112 260H494" stroke="#E3DFEE" stroke-width="8"/>
+  <!-- Chrome Grille & Lights -->
+  <rect x="474" y="232" width="22" height="46" rx="8" fill="#EFEBF8"/>
+  <circle cx="468" cy="230" r="14" fill="#FFFFFF" stroke="#1D1831" stroke-width="4"/>
+  <!-- Rear Wheel -->
+  <circle cx="192" cy="298" r="52" fill="#1D1831"/>
+  <circle cx="192" cy="298" r="34" fill="#F5F6F8"/>
+  <circle cx="192" cy="298" r="18" fill="#C4489B"/>
+  <!-- Front Wheel -->
+  <circle cx="410" cy="298" r="52" fill="#1D1831"/>
+  <circle cx="410" cy="298" r="34" fill="#F5F6F8"/>
+  <circle cx="410" cy="298" r="18" fill="#C4489B"/>
+  <!-- Steering Wheel -->
+  <path d="M294 214L274 188" stroke="#1D1831" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="268" cy="186" rx="16" ry="7" fill="none" stroke="#1D1831" stroke-width="6"/>
+</svg>

@@ -1,0 +1,8 @@
+{
+  "name": "ازمیر",
+  "description": "پیش‌نمایش فروشگاه اینترنتی ازمیر—فروش تخصصی انواع ماشین و موتور شارژی کودک",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

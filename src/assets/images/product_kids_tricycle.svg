@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" rx="28" fill="#F5F6F8"/>
+  <ellipse cx="300" cy="378" rx="185" ry="20" fill="#E3DFEE"/>
+  <!-- Canopy -->
+  <path d="M180 124C180 86 226 62 288 62C338 62 372 82 378 112L218 134L180 124Z" fill="#5E3FA2"/>
+  <path d="M180 124L218 134L378 112" stroke="#C4489B" stroke-width="5" stroke-linecap="round"/>
+  <!-- Push Handle -->
+  <path d="M184 226L138 110H116" stroke="#1D1831" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="104" y="99" width="28" height="20" rx="9" fill="#C4489B"/>
+  <!-- Seat -->
+  <rect x="228" y="180" width="76" height="58" rx="18" fill="#2F3A8F"/>
+  <rect x="220" y="226" width="96" height="24" rx="12" fill="#1D1831"/>
+  <!-- Frame -->
+  <path d="M220 268L318 268L392 174" stroke="#5E3FA2" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M372 172H416" stroke="#1D1831" stroke-width="11" stroke-linecap="round"/>
+  <path d="M386 196L412 314" stroke="#5E3FA2" stroke-width="12" stroke-linecap="round"/>
+  <!-- Rear Basket -->
+  <path d="M158 232H216L208 282H166L158 232Z" fill="#EFEBF8" stroke="#5E3FA2" stroke-width="4"/>
+  <!-- Wheels -->
+  <circle cx="204" cy="322" r="44" fill="#1D1831"/>
+  <circle cx="204" cy="322" r="24" fill="#EFEBF8"/>
+  <circle cx="204" cy="322" r="10" fill="#5E3FA2"/>
+  <circle cx="412" cy="316" r="52" fill="#1D1831"/>
+  <circle cx="412" cy="316" r="29" fill="#EFEBF8"/>
+  <circle cx="412" cy="316" r="12" fill="#C4489B"/>
+  <!-- Pedals -->
+  <circle cx="412" cy="316" r="5" fill="#1D1831"/>
+  <path d="M412 316L432 340" stroke="#1D1831" stroke-width="6" stroke-linecap="round"/>
+  <rect x="424" y="338" width="22" height="9" rx="4" fill="#1D1831"/>
+</svg>
